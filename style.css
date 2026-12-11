@@ -41,7 +41,7 @@ body {
     line-height: 1.6;
 }
 
-h1, h2 {
+h1, h2, h3 {
     font-weight: 800;
 }
 
@@ -60,6 +60,8 @@ a:hover {
 img {
     max-width: 100%;
     height: auto;
+    display: block;
+    margin: 0 auto;
 }
 
 /* ========== Mise en page ========== */
